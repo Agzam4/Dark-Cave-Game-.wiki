@@ -4,14 +4,14 @@
 [Control • Управление](https://github.com/Agzam4/Dark-Cave-Game-/wiki/Control-•-Управление)
 
 ## Blocks
-![](https://github.com/Agzam4/Dark-Cave-Game-/blob/main/CAVE%20GAME/textures/up/3.png?raw=true) [Cyan Crystal](https://github.com/Agzam4/Dark-Cave-Game-/wiki/Cyan-crystal)
+[![](https://github.com/Agzam4/Dark-Cave-Game-/blob/main/CAVE%20GAME/textures/up/3.png?raw=true) Cyan Crystal](https://github.com/Agzam4/Dark-Cave-Game-/wiki/Cyan-crystal)
 
-![](https://github.com/Agzam4/Dark-Cave-Game-/blob/main/CAVE%20GAME/textures/up/4.png?raw=true) [Amethysts](https://github.com/Agzam4/Dark-Cave-Game-/wiki/Amethysts)
+[![](https://github.com/Agzam4/Dark-Cave-Game-/blob/main/CAVE%20GAME/textures/up/4.png?raw=true) Amethysts](https://github.com/Agzam4/Dark-Cave-Game-/wiki/Amethysts)
 
-![](https://github.com/Agzam4/Dark-Cave-Game-/blob/main/CAVE%20GAME/textures/up/5.png?raw=true) [Lava](https://github.com/Agzam4/Dark-Cave-Game-/wiki/Lava)
+[![](https://github.com/Agzam4/Dark-Cave-Game-/blob/main/CAVE%20GAME/textures/up/5.png?raw=true) Lava](https://github.com/Agzam4/Dark-Cave-Game-/wiki/Lava)
 
-![](https://github.com/Agzam4/Dark-Cave-Game-/blob/main/CAVE%20GAME/textures/up/6.png?raw=true) [Gold](https://github.com/Agzam4/Dark-Cave-Game-/wiki/Gold)
+[![](https://github.com/Agzam4/Dark-Cave-Game-/blob/main/CAVE%20GAME/textures/up/6.png?raw=true) Gold](https://github.com/Agzam4/Dark-Cave-Game-/wiki/Gold)
 
-![](https://github.com/Agzam4/Dark-Cave-Game-/blob/main/CAVE%20GAME/textures/up/7.png?raw=true) [Mysterious stone](https://github.com/Agzam4/Dark-Cave-Game-/wiki/Mysterious_stone)
+[![](https://github.com/Agzam4/Dark-Cave-Game-/blob/main/CAVE%20GAME/textures/up/7.png?raw=true) Mysterious stone](https://github.com/Agzam4/Dark-Cave-Game-/wiki/Mysterious_stone)
 
-![](https://github.com/Agzam4/Dark-Cave-Game-/blob/main/CAVE%20GAME/textures/up/8.png?raw=true) [Up Boost](https://github.com/Agzam4/Dark-Cave-Game-/wiki/Up_boost)
+[![](https://github.com/Agzam4/Dark-Cave-Game-/blob/main/CAVE%20GAME/textures/up/8.png?raw=true) Up Boost](https://github.com/Agzam4/Dark-Cave-Game-/wiki/Up_boost)
