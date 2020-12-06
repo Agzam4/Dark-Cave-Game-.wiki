@@ -14,4 +14,4 @@ Dangerous
 
 **ID:** 5
 
-**Rareness:** 2%
+**Rareness:** 20%
