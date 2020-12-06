@@ -9,3 +9,5 @@
 ![](https://github.com/Agzam4/Dark-Cave-Game-/blob/main/CAVE%20GAME/textures/up/4.png?raw=true) [Amethysts](https://github.com/Agzam4/Dark-Cave-Game-/wiki/Amethysts)
 
 ![](https://github.com/Agzam4/Dark-Cave-Game-/blob/main/CAVE%20GAME/textures/up/5.png?raw=true) [Lava](https://github.com/Agzam4/Dark-Cave-Game-/wiki/Lava)
+
+![](https://github.com/Agzam4/Dark-Cave-Game-/blob/main/CAVE%20GAME/textures/up/6.png?raw=true) [Gold](https://github.com/Agzam4/Dark-Cave-Game-/wiki/Gold)
