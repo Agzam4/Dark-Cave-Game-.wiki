@@ -13,3 +13,5 @@
 ![](https://github.com/Agzam4/Dark-Cave-Game-/blob/main/CAVE%20GAME/textures/up/6.png?raw=true) [Gold](https://github.com/Agzam4/Dark-Cave-Game-/wiki/Gold)
 
 ![](https://github.com/Agzam4/Dark-Cave-Game-/blob/main/CAVE%20GAME/textures/up/7.png?raw=true) [Mysterious stone](https://github.com/Agzam4/Dark-Cave-Game-/wiki/Mysterious_stone)
+
+![](https://github.com/Agzam4/Dark-Cave-Game-/blob/main/CAVE%20GAME/textures/up/8.png?raw=true) [Up Boost](https://github.com/Agzam4/Dark-Cave-Game-/wiki/Up_boost)
