@@ -14,4 +14,4 @@ Decoration
 
 **ID:** 4
 
-**Rareness:** 0,02%
+**Rareness:** 2%
