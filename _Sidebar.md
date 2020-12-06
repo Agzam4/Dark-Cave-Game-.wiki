@@ -5,3 +5,5 @@
 
 ## Blocks
 ![](https://github.com/Agzam4/Dark-Cave-Game-/blob/main/CAVE%20GAME/textures/up/3.png?raw=true) [Cyan Crystal](https://github.com/Agzam4/Dark-Cave-Game-/wiki/Cyan-crystal)
+
+![](https://github.com/Agzam4/Dark-Cave-Game-/blob/main/CAVE%20GAME/textures/up/4.png?raw=true) [Amethysts](https://github.com/Agzam4/Dark-Cave-Game-/wiki/Amethysts)
