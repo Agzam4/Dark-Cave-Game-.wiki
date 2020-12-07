@@ -17,3 +17,5 @@
 [![](https://github.com/Agzam4/Dark-Cave-Game-/blob/main/CAVE%20GAME/textures/up/8.png?raw=true) Up Boost](https://github.com/Agzam4/Dark-Cave-Game-/wiki/Up-Boost)
 
 [![](https://github.com/Agzam4/Dark-Cave-Game-/blob/main/CAVE%20GAME/textures/up/9.png?raw=true) Greenshrooms](https://github.com/Agzam4/Dark-Cave-Game-/wiki/Greenshrooms)
+
+[![](https://github.com/Agzam4/Dark-Cave-Game-/blob/main/CAVE%20GAME/textures/up/10.png?raw=true) Blueshrooms](https://github.com/Agzam4/Dark-Cave-Game-/wiki/Blueshrooms)
