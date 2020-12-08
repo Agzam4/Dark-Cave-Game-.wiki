@@ -1,7 +1,7 @@
 # About
 #### [Home](https://github.com/Agzam4/Dark-Cave-Game-/wiki)
 
-#### [Game-•-Игра](https://github.com/Agzam4/Dark-Cave-Game-/wiki/Game-•-Игра)
+#### [Game · Игра](https://github.com/Agzam4/Dark-Cave-Game-/wiki/Game-•-Игра)
 
 # Blocks
 
