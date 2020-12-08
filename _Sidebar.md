@@ -4,6 +4,9 @@
 [Control • Управление](https://github.com/Agzam4/Dark-Cave-Game-/wiki/Control-•-Управление)
 
 ## Blocks
+
+[![](https://github.com/Agzam4/Dark-Cave-Game-/blob/main/CAVE%20GAME/textures/0.png?raw=true) Background](https://github.com/Agzam4/Dark-Cave-Game-/wiki/Background)
+
 [![](https://github.com/Agzam4/Dark-Cave-Game-/blob/main/CAVE%20GAME/textures/up/3.png?raw=true) Cyan Crystal](https://github.com/Agzam4/Dark-Cave-Game-/wiki/Cyan-crystal)
 
 [![](https://github.com/Agzam4/Dark-Cave-Game-/blob/main/CAVE%20GAME/textures/up/4.png?raw=true) Amethysts](https://github.com/Agzam4/Dark-Cave-Game-/wiki/Amethysts)
@@ -18,4 +21,4 @@
 
 [![](https://github.com/Agzam4/Dark-Cave-Game-/blob/main/CAVE%20GAME/textures/up/9.png?raw=true) Greenshrooms](https://github.com/Agzam4/Dark-Cave-Game-/wiki/Greenshrooms)
 
-[![](https://github.com/Agzam4/Dark-Cave-Game-/blob/main/CAVE%20GAME/textures/up/10.png?raw=true) Blueshrooms](https://github.com/Agzam4/Dark-Cave-Game-/wiki/Blueshrooms)
+[![](https://github.com/Agzam4/Dark-Cave-Game-/blob/main/CAVE%20GAME/textures/up/10.png?raw=true) Blue shrooms](https://github.com/Agzam4/Dark-Cave-Game-/wiki/Blueshrooms)
