@@ -1,4 +1,4 @@
-# ⌨ Control • Управление
+# ⌨ Control
 
 
 ###  [ENG]
